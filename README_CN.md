@@ -2,6 +2,14 @@
 
 ![](F-Stack.png)
 
+## 中文文档导航
+
+- [README 中文版](README_CN.md) - 本文档
+- [快速入门指南](doc/F-Stack_Quick_Start_CN.md) - 从零开始安装和使用 F-Stack
+- [架构详解](doc/F-Stack_Architecture_CN.md) - 深入理解 F-Stack 的设计和实现
+- [API 参考手册](doc/F-Stack_API_Reference_CN.md) - 完整的 API 文档和示例
+- [常见问题解答](doc/F-Stack_FAQ_CN.md) - 解决常见问题和疑惑
+
 ## 项目简介
 
 F-Stack 是一个基于 DPDK 的开源高性能网络框架，具有以下特点：
