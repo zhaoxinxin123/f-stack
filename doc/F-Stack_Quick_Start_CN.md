@@ -115,13 +115,14 @@ pip3 install pyelftools --upgrade
 ### 2. 克隆F-Stack仓库
 
 ```bash
-# 创建工作目录
+# 创建工作目录并克隆代码
 sudo mkdir -p /data/f-stack
-cd /data
+cd /data/f-stack
 
-# 克隆代码（使用您的仓库地址）
-git clone https://github.com/F-Stack/f-stack.git f-stack
-cd f-stack
+# 克隆代码（使用官方仓库地址）
+git clone https://github.com/F-Stack/f-stack.git .
+# 或者克隆到指定目录
+# git clone https://github.com/F-Stack/f-stack.git /data/f-stack
 
 # 查看版本
 cat VERSION
@@ -741,7 +742,7 @@ cd /data/f-stack/tools
 1. **阅读详细文档**
    - [API参考手册](F-Stack_API_Reference_CN.md)
    - [架构详解](F-Stack_Architecture_CN.md)
-   - [开发指南](F-Stack_Development_Guide.md)
+   - [开发指南](F-Stack_Development_Guide.md)（英文版）
 
 2. **开发自己的应用**
    - 参考 example/main.c
